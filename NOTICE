@@ -1,0 +1,9 @@
+MinimizerToken
+
+An independent Rust implementation of experience-driven token cost control
+for OpenCode coding agents: environment-fact learning, budgeted injection and
+loop guarding. Written from scratch; no source code from other projects was
+copied.
+
+Third-party Rust crates keep their own licenses; see Cargo.lock and the
+crate metadata in the offline registry.

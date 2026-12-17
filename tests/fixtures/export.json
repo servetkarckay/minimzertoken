@@ -1,0 +1,12 @@
+{
+  "info": {"id": "ses_fixture", "directory": "/tmp/mt-test/repo"},
+  "messages": [
+    {"id": "u1", "type": "user", "text": "Run the tests and fix them."},
+    {"id": "a1", "type": "assistant", "model": {"id": "test-model"}, "cost": 0.01, "tokens": {"input": 100, "output": 40, "cache": {"read": 10}},
+     "content": [
+       {"type": "text", "text": "I will run pytest."},
+       {"type": "tool", "tool": "bash", "callID": "c1", "state": {"status": "completed", "input": {"command": "pytest -q"}, "output": "ModuleNotFoundError: No module named pytest", "metadata": {"exit": 1}}},
+       {"type": "tool", "tool": "bash", "callID": "c2", "state": {"status": "completed", "input": {"command": "python -m pytest -q"}, "output": "3 passed in 0.10s", "metadata": {"exit": 0}}}
+     ]}
+  ]
+}
